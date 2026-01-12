@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        {%csrf_token %}
+        a:<input type="text" id="num1" name="num1"><br>
+        b:<input type="text" id="num2" name="num2"><br>
+        <input type="submit" value="add">
+        <h2>first num=={{firstnum}}</h2>
+        <h2>second num={{secondnum}}</h2>
+        <h2>
+            result={{result}}
+        </h2>
+    </form>
+</body>
+</html>
